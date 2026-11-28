@@ -83,7 +83,3 @@ def minTrioDegree(n: int, edges: list[list[int]]) -> int:
         return min(graus)
     else:
         return -1
-
-print(minTrioDegree(6, [[1, 2], [1, 3], [2, 3], [1, 4], [2, 5], [3, 6], [4, 5], [5, 6]]))
-
-print(minTrioDegree(7, [[1, 2], [2, 3], [3, 1], [3, 4], [4, 5], [5, 6], [6, 4], [6, 7]]))
